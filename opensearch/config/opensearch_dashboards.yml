@@ -1,0 +1,19 @@
+# リモートからアクセス可能にする
+server.host: '0.0.0.0'
+
+# 3.3の新しい機能を有効化
+# ref: http://opensearch.org/blog/explore-opensearch-3-3/
+uiSettings:
+  overrides:
+    "theme:version": v9
+    "home:useNewHomePage": true
+    "query:enhancements:enabled": true
+
+opensearch.ignoreVersionMismatch: true
+data.savedQueriesNewUI.enabled: true
+explore.enabled: true
+opensearchDashboards.branding.useExpandedHeader: false
+
+# 不要な画面を無効化
+home.disableWelcomeScreen: true
+home.disableExperienceModal: true
